@@ -1,0 +1,1567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devyani International Store Review Audit - India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Paper & Ink: near-black on off-white */
+      --bg: #F7F6F2;
+      --surface: #FFFFFF;
+      --surface-alt: #F1EFE9;
+      --ink: #14191F;
+      --ink-secondary: #424B54;
+      --ink-muted: #66707A;
+      --border: #DFDDD5;
+      --border-strong: #C5C2B8;
+
+      /* Official sampled brand colors (no invented palette) */
+      --devyani-navy: #1E2731;     /* dil-rjcorp.com main.css */
+      --devyani-accent: #ECAE30;   /* dil-rjcorp.com main.css */
+      --brand-kfc: #E4002B;        /* online.kfc.co.in */
+      --brand-pizzahut: #DA291C;   /* pizzahut.co.in */
+      --brand-costa: #6B1831;      /* costacoffee.in theme-color */
+      --brand-vaango: #62813B;     /* dil-rjcorp.com main.css */
+
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+
+    a { color: var(--devyani-navy); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: var(--brand-kfc); }
+
+    /* Top Devyani accent hairline */
+    .top-bar {
+      height: 4px;
+      background: linear-gradient(90deg, var(--devyani-navy) 0%, var(--devyani-navy) 65%, var(--devyani-accent) 65%, var(--devyani-accent) 100%);
+    }
+
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    /* Header */
+    header {
+      border-bottom: 2px solid var(--devyani-navy);
+      padding-bottom: 18px;
+      margin-bottom: 20px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .kicker-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--devyani-accent);
+      border: 1px solid var(--devyani-navy);
+      display: inline-block;
+    }
+
+    h1 {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .header-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      text-align: right;
+    }
+
+    .disclosure {
+      margin-top: 12px;
+      padding: 10px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--devyani-accent);
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    .disclosure strong { color: var(--ink); }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-group label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    select, input[type="search"] {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      padding: 6px 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--ink);
+      border-radius: 2px;
+    }
+
+    select:focus, input[type="search"]:focus {
+      outline: 2px solid var(--devyani-navy);
+      outline-offset: 1px;
+    }
+
+    .btn {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border: 1px solid var(--devyani-navy);
+      background: var(--surface);
+      color: var(--devyani-navy);
+      cursor: pointer;
+      border-radius: 2px;
+      transition: background 0.12s, color 0.12s;
+    }
+
+    .btn:hover { background: var(--devyani-navy); color: #FFF; }
+
+    .btn-primary {
+      background: var(--devyani-navy);
+      color: #FFF;
+    }
+
+    .btn-primary:hover {
+      background: #0f141a;
+    }
+
+    .filter-spacer { flex: 1; }
+
+    .filter-status {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Headline Strip (3 numbers) */
+    .headline-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--devyani-navy);
+      padding: 16px 18px;
+    }
+
+    .kpi-card.accent { border-top-color: var(--devyani-accent); }
+    .kpi-card.alert { border-top-color: var(--brand-kfc); }
+
+    .kpi-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .kpi-value {
+      font-family: var(--font-mono);
+      font-size: clamp(28px, 3.6vw, 38px);
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-sub {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Sections */
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .section-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .toggle-group {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .toggle-btn {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 10px;
+      background: var(--bg);
+      color: var(--ink-secondary);
+      border: none;
+      border-right: 1px solid var(--border-strong);
+      cursor: pointer;
+    }
+
+    .toggle-btn:last-child { border-right: none; }
+    .toggle-btn.active {
+      background: var(--devyani-navy);
+      color: #FFF;
+    }
+
+    /* Grid layouts */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    /* Brand badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 2px;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+
+    .swatch {
+      width: 8px;
+      height: 8px;
+      border-radius: 1px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .badge-kfc { background: #FDF0F2; color: #9E001E; border-color: #F5C2CB; }
+    .badge-pizzahut { background: #FDF2F1; color: #9A1B12; border-color: #F4C7C3; }
+    .badge-costa { background: #F7EFF2; color: #541226; border-color: #DEC3CC; }
+    .badge-vaango { background: #F2F6EE; color: #3E5424; border-color: #CADBB8; }
+
+    .tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 1px 5px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      border-radius: 2px;
+      margin-right: 4px;
+      margin-top: 3px;
+    }
+
+    .tag-ops {
+      background: #FDF0F2;
+      border-color: #F5C2CB;
+      color: #9E001E;
+      font-weight: 600;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+
+    th {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 2px solid var(--devyani-navy);
+      background: var(--surface-alt);
+      white-space: nowrap;
+      user-select: none;
+    }
+
+    th.sortable { cursor: pointer; }
+    th.sortable:hover { color: var(--ink); }
+    th.num-col, td.num-col { text-align: right; }
+
+    td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tbody tr:hover { background: #FAF9F5; }
+    tbody tr.clickable { cursor: pointer; }
+
+    /* Bar visualizers */
+    .bar-row {
+      margin-bottom: 12px;
+    }
+
+    .bar-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 12.5px;
+      margin-bottom: 4px;
+    }
+
+    .bar-track {
+      height: 10px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      transition: width 0.2s ease;
+    }
+
+    .mini-bar-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      justify-content: flex-end;
+    }
+
+    .mini-bar {
+      width: 54px;
+      height: 6px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: inline-block;
+    }
+
+    .mini-bar > span {
+      display: block;
+      height: 100%;
+    }
+
+    /* Quote cell */
+    .quote-text {
+      font-size: 12px;
+      color: var(--ink);
+      line-height: 1.42;
+      max-width: 440px;
+    }
+
+    .quote-meta {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    .outlet-name {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .outlet-loc {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+      max-width: 240px;
+    }
+
+    /* Chart panels */
+    .chart-box {
+      border: 1px solid var(--border);
+      background: #FCFBF9;
+      padding: 14px;
+    }
+
+    .chart-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-secondary);
+      margin-bottom: 12px;
+    }
+
+    /* Theme comparison rows */
+    .theme-row {
+      display: grid;
+      grid-template-columns: 190px 1fr 110px;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .theme-row:last-child { border-bottom: none; }
+
+    .theme-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .theme-bar-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .theme-bar-track {
+      flex: 1;
+      height: 9px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    .theme-bar-fill { height: 100%; }
+
+    /* Pagination */
+    .pager {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+
+    /* Limitations */
+    .limits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+
+    .limit-item {
+      padding: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .limit-item h3 {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--devyani-navy);
+      margin-bottom: 5px;
+    }
+
+    .limit-item p {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    .empty-state {
+      padding: 24px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+    }
+
+    @media (max-width: 900px) {
+      .headline-strip { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .theme-row { grid-template-columns: 130px 1fr 90px; }
+      .header-meta { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar"></div>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div>
+          <div class="kicker">
+            <span class="kicker-dot"></span>
+            PUBLIC GOOGLE MAPS AUDIT · INDIA QSR FOOTPRINT
+          </div>
+          <h1>Devyani International Store Review Audit - India</h1>
+        </div>
+        <div class="header-meta" id="headerMeta">
+          Loading data/stores.json…
+        </div>
+      </div>
+      <div class="disclosure">
+        <strong>Source &amp; Scope Notice:</strong> Every number on this page is derived directly from publicly visible Google Maps store listings and written customer reviews as of <span class="num" id="scrapeDateInline">—</span>, traceable row-by-row to <code>data/stores.json</code>. <strong>This is not a survey</strong>, and <strong>nothing on this page describes company practice, internal policy, or audited operating metrics.</strong> Only outlets with <strong>30+ written reviews</strong> enter any average, chart, or rank; outlets below that threshold are isolated in the low-data table at the bottom.
+      </div>
+    </header>
+
+    <!-- Filters + CSV Export -->
+    <div class="filter-bar" role="region" aria-label="Dashboard filters">
+      <div class="filter-group">
+        <label for="filterBrand">Brand</label>
+        <select id="filterBrand">
+          <option value="ALL">All brands</option>
+          <option value="KFC">KFC</option>
+          <option value="Pizza Hut">Pizza Hut</option>
+          <option value="Costa Coffee">Costa Coffee</option>
+          <option value="Vaango">Vaango</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filterCity">City</label>
+        <select id="filterCity">
+          <option value="ALL">All cities</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filterFormat">Format</label>
+        <select id="filterFormat">
+          <option value="ALL">All formats</option>
+          <option value="airport">Airport</option>
+          <option value="food court">Food court</option>
+          <option value="mall">Mall</option>
+          <option value="high street">High street</option>
+          <option value="highway">Highway</option>
+        </select>
+      </div>
+      <button class="btn" id="btnReset" type="button">Reset</button>
+      <div class="filter-spacer"></div>
+      <span class="filter-status" id="filterStatus">—</span>
+      <button class="btn btn-primary" id="btnExportCsv" type="button">Export CSV</button>
+    </div>
+
+    <!-- Headline Strip: 3 Numbers -->
+    <div class="headline-strip" aria-label="Headline audit metrics">
+      <div class="kpi-card accent">
+        <div class="kpi-label">Stores Analysed (30+ Written Reviews)</div>
+        <div class="kpi-value" id="kpiStores">—</div>
+        <div class="kpi-sub" id="kpiStoresSub">—</div>
+      </div>
+      <div class="kpi-card alert">
+        <div class="kpi-label">Chain 1–2 Star Review Share</div>
+        <div class="kpi-value" id="kpiNegShare">—</div>
+        <div class="kpi-sub" id="kpiNegShareSub">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Share of All 1–2★ Reviews in Bottom 50</div>
+        <div class="kpi-value" id="kpiBottom50Share">—</div>
+        <div class="kpi-sub" id="kpiBottom50ShareSub">—</div>
+      </div>
+    </div>
+
+    <!-- Section 1: Brand Comparison (Brand Gap) -->
+    <section id="secBrand">
+      <div class="section-head">
+        <div>
+          <div class="section-title">1. Brand Gap: KFC vs Pizza Hut vs Costa Coffee vs Vaango</div>
+          <div class="section-sub" id="brandSub">Comparing rating, 1–2 star share, owner reply rate, and wait/order friction across qualifying outlets.</div>
+        </div>
+        <div class="toggle-group" role="group" aria-label="Brand comparison scope">
+          <button class="toggle-btn active" id="btnBrandAll" type="button">All Qualifying</button>
+          <button class="toggle-btn" id="btnBrandSameCity" type="button">Same City Set (KFC+PH+Costa)</button>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-bottom: 16px;">
+        <div class="chart-box">
+          <div class="chart-label">1–2 Star Written Review Share (%)</div>
+          <div id="brandNegChart"></div>
+        </div>
+        <div class="chart-box">
+          <div class="chart-label">1–2 Star Reviews With No Owner Reply (%)</div>
+          <div id="brandNoReplyChart"></div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Brand</th>
+              <th class="num-col">Qualifying Stores</th>
+              <th class="num-col">Written Reviews</th>
+              <th class="num-col">Avg Rating</th>
+              <th class="num-col">Median Rating</th>
+              <th class="num-col">1–2★ Share</th>
+              <th class="num-col">1–2★ No Owner Reply</th>
+              <th class="num-col">1–2★ Reply Rate</th>
+              <th class="num-col">Wait/Accuracy Friction</th>
+            </tr>
+          </thead>
+          <tbody id="brandTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 2: Format Gap -->
+    <section id="secFormat">
+      <div class="section-head">
+        <div>
+          <div class="section-title">2. Format Gap: Airport &amp; Food Court vs Mall, High Street &amp; Highway</div>
+          <div class="section-sub">Transit/captive formats compared against destination malls and street-facing outlets on identical review criteria.</div>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-bottom: 16px;">
+        <div class="chart-box">
+          <div class="chart-label">1–2 Star Share by Store Format (%)</div>
+          <div id="formatNegChart"></div>
+        </div>
+        <div class="chart-box">
+          <div class="chart-label">Wait Time &amp; Order Accuracy Failure Rate by Format (%)</div>
+          <div id="formatOpsChart"></div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Format</th>
+              <th class="num-col">Stores</th>
+              <th class="num-col">Written Reviews</th>
+              <th class="num-col">Avg Rating</th>
+              <th class="num-col">Median Rating</th>
+              <th class="num-col">1–2★ Share</th>
+              <th class="num-col">1–2★ No Reply</th>
+              <th class="num-col">Wait/Accuracy Friction</th>
+            </tr>
+          </thead>
+          <tbody id="formatTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 3: Complaint Themes Bottom 50 vs Top 50 -->
+    <section id="secThemes">
+      <div class="section-head">
+        <div>
+          <div class="section-title">3. Complaint Themes: Bottom 50 vs Top 50</div>
+          <div class="section-sub" id="themesSub">Share of written reviews citing each theme within 1–2 star complaints (ranked by wait time &amp; order accuracy).</div>
+        </div>
+        <div class="toggle-group" role="group" aria-label="Theme cohort comparison">
+          <button class="toggle-btn active" id="btnTheme50" type="button">Bottom 50 vs Top 50</button>
+          <button class="toggle-btn" id="btnTheme25" type="button">Non-Overlapping Bottom 25 vs Top 25</button>
+        </div>
+      </div>
+      <div style="display:flex; gap:18px; align-items:center; margin-bottom:12px; font-family:var(--font-mono); font-size:11.5px;">
+        <span><span class="swatch" style="background:var(--brand-kfc); vertical-align:middle; margin-right:5px;"></span>Bottom Cohort (<span id="lblBotN">50</span> stores)</span>
+        <span><span class="swatch" style="background:var(--devyani-navy); vertical-align:middle; margin-right:5px;"></span>Top Cohort (<span id="lblTopN">50</span> stores)</span>
+      </div>
+      <div id="themesChart"></div>
+    </section>
+
+    <!-- Section 4: City Table -->
+    <section id="secCity">
+      <div class="section-head">
+        <div>
+          <div class="section-title">4. City Breakdown (Qualifying Stores)</div>
+          <div class="section-sub">Click any city row to filter the entire audit to that city. Click column headers to sort.</div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="sortable" data-city-sort="city">City</th>
+              <th>State</th>
+              <th>Brands</th>
+              <th class="num-col sortable" data-city-sort="stores">Stores</th>
+              <th class="num-col sortable" data-city-sort="written">Written Reviews</th>
+              <th class="num-col sortable" data-city-sort="avgRating">Avg Rating</th>
+              <th class="num-col sortable" data-city-sort="medRating">Median</th>
+              <th class="num-col sortable" data-city-sort="negShare">1–2★ Share</th>
+              <th class="num-col sortable" data-city-sort="negNoReply">1–2★ No Reply</th>
+              <th class="num-col sortable" data-city-sort="opsShare">Wait/Acc %</th>
+            </tr>
+          </thead>
+          <tbody id="cityTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 5: Bottom 50 Stores Table -->
+    <section id="secBottom50">
+      <div class="section-head">
+        <div>
+          <div class="section-title">5. Bottom 50 Outlets — Ranked on Wait Time &amp; Order Accuracy</div>
+          <div class="section-sub">Ranked by share of written reviews citing wait time or order accuracy failures (tie-broken by 1–2★ share, then Maps rating ascending). Every quote is verbatim from Google Maps.</div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="num-col">#</th>
+              <th>Outlet</th>
+              <th>City &amp; Format</th>
+              <th class="num-col">Written</th>
+              <th class="num-col">Rating</th>
+              <th class="num-col">1–2★ Share</th>
+              <th class="num-col">No Reply</th>
+              <th class="num-col">Wait / Acc %</th>
+              <th>Quoted Google Maps Review (Verbatim)</th>
+            </tr>
+          </thead>
+          <tbody id="bottom50Body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 6: Low-Data Table (< 30 Written Reviews) -->
+    <section id="secLowData">
+      <div class="section-head">
+        <div>
+          <div class="section-title">6. Low-Data Outlets (&lt; 30 Written Reviews — Excluded From All Averages &amp; Ranks)</div>
+          <div class="section-sub" id="lowDataSub">Discovered operational India listings with fewer than 30 written reviews captured. Shown strictly for footprint completeness.</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <input type="search" id="lowDataSearch" style="min-width:250px;" placeholder="Search city, outlet, address…" aria-label="Search low-data outlets" />
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Brand</th>
+              <th>Outlet &amp; Address</th>
+              <th>City</th>
+              <th>State</th>
+              <th>Format</th>
+              <th class="num-col">Maps Rating</th>
+              <th class="num-col">Total Ratings</th>
+              <th class="num-col">Written Captured</th>
+            </tr>
+          </thead>
+          <tbody id="lowDataBody"></tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <span id="lowDataPagerInfo">—</span>
+        <div style="display:flex; gap:6px;">
+          <button class="btn" id="btnLowPrev" type="button">Prev</button>
+          <button class="btn" id="btnLowNext" type="button">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Limitations & Methodology -->
+    <section id="secLimits">
+      <div class="section-head">
+        <div>
+          <div class="section-title">7. Limitations, Sample Bounds &amp; Provenance</div>
+          <div class="section-sub">Explicit scope boundaries for interpreting public Google Maps review data.</div>
+        </div>
+      </div>
+      <div class="limits-grid" id="limitsGrid"></div>
+    </section>
+  </div>
+
+  <script>
+    const BRAND_COLORS = {
+      'KFC': '#E4002B',
+      'Pizza Hut': '#DA291C',
+      'Costa Coffee': '#6B1831',
+      'Vaango': '#62813B',
+    };
+
+    const BRAND_BADGE_CLASS = {
+      'KFC': 'badge-kfc',
+      'Pizza Hut': 'badge-pizzahut',
+      'Costa Coffee': 'badge-costa',
+      'Vaango': 'badge-vaango',
+    };
+
+    const THEME_LABELS = {
+      wait_time: 'Wait Time & Slow Service',
+      order_accuracy: 'Order Accuracy & Billing',
+      food_quality: 'Food Quality & Freshness',
+      staff_behavior: 'Staff Behavior',
+      hygiene_cleanliness: 'Hygiene & Cleanliness',
+      availability_stock: 'Stock & Equipment',
+      portion_value: 'Portion & Value',
+    };
+
+    const FORMAT_ORDER = ['airport', 'food court', 'mall', 'high street', 'highway'];
+    const BRAND_ORDER = ['KFC', 'Pizza Hut', 'Costa Coffee', 'Vaango'];
+
+    const state = {
+      meta: null,
+      allStores: [],
+      qualifying: [],
+      lowData: [],
+      brand: 'ALL',
+      city: 'ALL',
+      format: 'ALL',
+      brandScope: 'ALL', // 'ALL' | 'SAME_CITY'
+      themeMode: '50',   // '50' | '25'
+      citySort: { key: 'negShare', dir: 'desc' },
+      lowDataSearch: '',
+      lowDataPage: 1,
+      lowDataPageSize: 25,
+    };
+
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function pct(val, digits = 1) {
+      if (val === null || val === undefined || Number.isNaN(val)) return '—';
+      return (val * 100).toFixed(digits) + '%';
+    }
+
+    function numFmt(n) {
+      return Number(n || 0).toLocaleString('en-IN');
+    }
+
+    function median(arr) {
+      if (!arr.length) return null;
+      const s = [...arr].sort((a, b) => a - b);
+      const mid = Math.floor(s.length / 2);
+      return s.length % 2 === 0 ? (s[mid - 1] + s[mid]) / 2 : s[mid];
+    }
+
+    function brandBadge(brand) {
+      const cls = BRAND_BADGE_CLASS[brand] || '';
+      const col = BRAND_COLORS[brand] || '#1E2731';
+      return `<span class="badge ${cls}"><span class="swatch" style="background:${col}"></span>${esc(brand)}</span>`;
+    }
+
+    function shortLocality(address, city) {
+      if (!address) return '';
+      const parts = address.split(',').map((s) => s.trim()).filter(Boolean);
+      // Drop trailing India / pincode / state / city duplicates
+      const filtered = parts.filter((p) => !/^india$/i.test(p) && !/^\d{6}$/.test(p));
+      return filtered.slice(0, 2).join(', ');
+    }
+
+    function summarize(list) {
+      const n = list.length;
+      if (!n) {
+        return { stores: 0, written: 0, avgRating: null, medRating: null, negCount: 0, negShare: 0, negNoReplyCount: 0, negNoReplyShare: 0, replyRate: 0, opsCount: 0, opsShare: 0, waitCount: 0, accCount: 0 };
+      }
+      const written = list.reduce((a, s) => a + s.written_review_count, 0);
+      const negCount = list.reduce((a, s) => a + s.neg_1_2_count, 0);
+      const negNoReplyCount = list.reduce((a, s) => a + s.neg_no_reply_count, 0);
+      const opsCount = list.reduce((a, s) => a + s.ops_friction_count, 0);
+      const waitCount = list.reduce((a, s) => a + s.wait_time_neg_count, 0);
+      const accCount = list.reduce((a, s) => a + s.order_accuracy_neg_count, 0);
+      const ratings = list.map((s) => s.rating).filter((r) => typeof r === 'number');
+      const avgRating = ratings.length ? ratings.reduce((a, b) => a + b, 0) / ratings.length : null;
+      const medRating = median(ratings);
+      const negNoReplyShare = negCount > 0 ? negNoReplyCount / negCount : 0;
+      return {
+        stores: n,
+        written,
+        avgRating,
+        medRating,
+        negCount,
+        negShare: written > 0 ? negCount / written : 0,
+        negNoReplyCount,
+        negNoReplyShare,
+        replyRate: negCount > 0 ? 1 - negNoReplyShare : 0,
+        opsCount,
+        opsShare: written > 0 ? opsCount / written : 0,
+        waitCount,
+        accCount,
+      };
+    }
+
+    function sortBottom50(list) {
+      return [...list].sort((a, b) =>
+        (b.ops_friction_share - a.ops_friction_share) ||
+        (b.neg_1_2_share - a.neg_1_2_share) ||
+        ((a.rating ?? 5) - (b.rating ?? 5)) ||
+        (b.written_review_count - a.written_review_count)
+      );
+    }
+
+    function getFilteredQualifying() {
+      return state.qualifying.filter((s) => {
+        if (state.brand !== 'ALL' && s.brand !== state.brand) return false;
+        if (state.city !== 'ALL' && s.city !== state.city) return false;
+        if (state.format !== 'ALL' && s.format !== state.format) return false;
+        return true;
+      });
+    }
+
+    function getSharedCities3(list) {
+      const byCity = {};
+      for (const s of list) {
+        if (!byCity[s.city]) byCity[s.city] = new Set();
+        byCity[s.city].add(s.brand);
+      }
+      return new Set(
+        Object.entries(byCity)
+          .filter(([, set]) => set.has('KFC') && set.has('Pizza Hut') && set.has('Costa Coffee'))
+          .map(([city]) => city)
+      );
+    }
+
+    function renderBarList(containerId, rows, maxVal) {
+      const el = document.getElementById(containerId);
+      if (!rows.length) {
+        el.innerHTML = '<div class="empty-state">No qualifying stores match the current filter.</div>';
+        return;
+      }
+      const cap = Math.max(maxVal || 0.01, ...rows.map((r) => r.value), 0.05);
+      el.innerHTML = rows.map((r) => `
+        <div class="bar-row">
+          <div class="bar-row-head">
+            <span><strong>${esc(r.label)}</strong> <span style="color:var(--ink-muted); font-size:11.5px;">${esc(r.meta || '')}</span></span>
+            <span class="num" style="font-weight:600;">${esc(r.display)}</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:${Math.min(100, (r.value / cap) * 100).toFixed(1)}%; background:${r.color};"></div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderAll() {
+      const filtered = getFilteredQualifying();
+      const chainStats = summarize(filtered);
+
+      // Filter status
+      const activeFilters = [];
+      if (state.brand !== 'ALL') activeFilters.push(state.brand);
+      if (state.city !== 'ALL') activeFilters.push(state.city);
+      if (state.format !== 'ALL') activeFilters.push(state.format);
+      document.getElementById('filterStatus').textContent = activeFilters.length
+        ? `Filter: ${activeFilters.join(' · ')} (${filtered.length} qualifying)`
+        : `Showing all ${filtered.length} qualifying outlets (30+ written reviews)`;
+
+      // 1. Headline Strip (3 Numbers)
+      const ranked = sortBottom50(filtered);
+      const bottom50 = ranked.slice(0, 50);
+      const b50Neg = bottom50.reduce((a, s) => a + s.neg_1_2_count, 0);
+      const b50ShareOfAllNeg = chainStats.negCount > 0 ? b50Neg / chainStats.negCount : 0;
+
+      document.getElementById('kpiStores').textContent = numFmt(chainStats.stores);
+      document.getElementById('kpiStoresSub').innerHTML = `
+        <span><strong class="num">${numFmt(chainStats.written)}</strong> written reviews</span>
+        <span>Avg <strong class="num">${chainStats.avgRating ? chainStats.avgRating.toFixed(2) : '—'}</strong> · Med <strong class="num">${chainStats.medRating ? chainStats.medRating.toFixed(2) : '—'}</strong></span>
+        <span>${numFmt(state.lowData.length)} low-data excluded</span>
+      `;
+
+      document.getElementById('kpiNegShare').textContent = pct(chainStats.negShare);
+      document.getElementById('kpiNegShareSub').innerHTML = `
+        <span><strong class="num">${numFmt(chainStats.negCount)}</strong> / ${numFmt(chainStats.written)} written</span>
+        <span><strong class="num">${pct(chainStats.negNoReplyShare)}</strong> unanswered by owner</span>
+      `;
+
+      document.getElementById('kpiBottom50Share').textContent = pct(b50ShareOfAllNeg);
+      document.getElementById('kpiBottom50ShareSub').innerHTML = `
+        <span><strong class="num">${numFmt(b50Neg)}</strong> of ${numFmt(chainStats.negCount)} 1–2★ reviews</span>
+        <span>Top ${Math.min(50, filtered.length)} stores by wait/order friction</span>
+      `;
+
+      // 2. Brand Comparison
+      const sharedCities = getSharedCities3(state.qualifying);
+      const brandBase = state.brandScope === 'SAME_CITY'
+        ? filtered.filter((s) => sharedCities.has(s.city) && ['KFC', 'Pizza Hut', 'Costa Coffee'].includes(s.brand))
+        : filtered;
+
+      const brandSubEl = document.getElementById('brandSub');
+      if (state.brandScope === 'SAME_CITY') {
+        brandSubEl.textContent = `Controlled same-city comparison (KFC vs Pizza Hut vs Costa Coffee across ${sharedCities.size} shared qualifying cities: ${[...sharedCities].sort().join(', ')}).`;
+      } else {
+        brandSubEl.textContent = 'Comparing rating, 1–2 star share, owner reply rate, and wait/order friction across all qualifying outlets (30+ written reviews).';
+      }
+
+      const activeBrands = state.brandScope === 'SAME_CITY' ? ['KFC', 'Pizza Hut', 'Costa Coffee'] : BRAND_ORDER;
+      const brandRows = activeBrands.map((b) => ({
+        brand: b,
+        ...summarize(brandBase.filter((s) => s.brand === b)),
+      })).filter((r) => r.stores > 0);
+
+      renderBarList(
+        'brandNegChart',
+        brandRows.map((r) => ({
+          label: r.brand,
+          meta: `(${r.stores} stores · ${numFmt(r.written)} rev)`,
+          value: r.negShare,
+          display: pct(r.negShare),
+          color: BRAND_COLORS[r.brand],
+        })),
+        0.5
+      );
+
+      renderBarList(
+        'brandNoReplyChart',
+        brandRows.map((r) => ({
+          label: r.brand,
+          meta: `(${r.negNoReplyCount}/${r.negCount} 1–2★ unaddressed)`,
+          value: r.negNoReplyShare,
+          display: pct(r.negNoReplyShare),
+          color: BRAND_COLORS[r.brand],
+        })),
+        1.0
+      );
+
+      const brandBody = document.getElementById('brandTableBody');
+      if (!brandRows.length) {
+        brandBody.innerHTML = '<tr><td colspan="9" class="empty-state">No qualifying stores for this brand scope / filter.</td></tr>';
+      } else {
+        brandBody.innerHTML = brandRows.map((r) => `
+          <tr>
+            <td>${brandBadge(r.brand)}</td>
+            <td class="num num-col">${numFmt(r.stores)}</td>
+            <td class="num num-col">${numFmt(r.written)}</td>
+            <td class="num num-col">${r.avgRating.toFixed(2)}</td>
+            <td class="num num-col">${r.medRating.toFixed(2)}</td>
+            <td class="num num-col" style="font-weight:600;">${pct(r.negShare)}</td>
+            <td class="num num-col">${pct(r.negNoReplyShare)}</td>
+            <td class="num num-col">${pct(r.replyRate)}</td>
+            <td class="num num-col">${pct(r.opsShare)}</td>
+          </tr>
+        `).join('');
+      }
+
+      // 3. Format Gap
+      const fmtColors = {
+        'airport': '#E4002B',
+        'food court': '#62813B',
+        'mall': '#1E2731',
+        'high street': '#6B1831',
+        'highway': '#B88114',
+      };
+      const fmtRows = FORMAT_ORDER.map((f) => ({
+        format: f,
+        ...summarize(filtered.filter((s) => s.format === f)),
+      })).filter((r) => r.stores > 0);
+
+      renderBarList(
+        'formatNegChart',
+        fmtRows.map((r) => ({
+          label: r.format.toUpperCase(),
+          meta: `(${r.stores} stores · avg ${r.avgRating.toFixed(2)})`,
+          value: r.negShare,
+          display: pct(r.negShare),
+          color: fmtColors[r.format],
+        })),
+        0.4
+      );
+
+      renderBarList(
+        'formatOpsChart',
+        fmtRows.map((r) => ({
+          label: r.format.toUpperCase(),
+          meta: `(${r.opsCount} wait/accuracy complaints)`,
+          value: r.opsShare,
+          display: pct(r.opsShare),
+          color: fmtColors[r.format],
+        })),
+        0.12
+      );
+
+      const fmtBody = document.getElementById('formatTableBody');
+      if (!fmtRows.length) {
+        fmtBody.innerHTML = '<tr><td colspan="8" class="empty-state">No qualifying stores for this filter.</td></tr>';
+      } else {
+        fmtBody.innerHTML = fmtRows.map((r) => `
+          <tr>
+            <td style="text-transform:capitalize; font-weight:600;">${esc(r.format)}</td>
+            <td class="num num-col">${numFmt(r.stores)}</td>
+            <td class="num num-col">${numFmt(r.written)}</td>
+            <td class="num num-col">${r.avgRating.toFixed(2)}</td>
+            <td class="num num-col">${r.medRating.toFixed(2)}</td>
+            <td class="num num-col" style="font-weight:600;">${pct(r.negShare)}</td>
+            <td class="num num-col">${pct(r.negNoReplyShare)}</td>
+            <td class="num num-col">${pct(r.opsShare)}</td>
+          </tr>
+        `).join('');
+      }
+
+      // 4. Complaint Themes: Bottom 50 vs Top 50 (or Non-overlapping Bottom 25 vs Top 25)
+      const cohortK = state.themeMode === '25' ? Math.min(25, Math.floor(ranked.length / 2)) : Math.min(50, ranked.length);
+      const botCohort = ranked.slice(0, cohortK);
+      const topCohort = [...ranked].reverse().slice(0, cohortK);
+
+      document.getElementById('lblBotN').textContent = botCohort.length;
+      document.getElementById('lblTopN').textContent = topCohort.length;
+
+      const overlapCount = Math.max(0, botCohort.length + topCohort.length - ranked.length);
+      document.getElementById('themesSub').textContent = overlapCount > 0
+        ? `Share of written reviews citing each theme in 1–2★ reviews. Note: with ${ranked.length} qualifying stores in view, Bottom ${botCohort.length} and Top ${topCohort.length} overlap on ${overlapCount} middle stores; use the Bottom 25 vs Top 25 toggle for disjoint tails.`
+        : `Share of written reviews citing each theme in 1–2★ reviews across disjoint Bottom ${botCohort.length} vs Top ${topCohort.length} cohorts.`;
+
+      const botWritten = botCohort.reduce((a, s) => a + s.written_review_count, 0) || 1;
+      const topWritten = topCohort.reduce((a, s) => a + s.written_review_count, 0) || 1;
+
+      const themeEntries = Object.entries(THEME_LABELS).map(([key, label]) => {
+        const botCount = botCohort.reduce((a, s) => a + (s.themes?.[key] || 0), 0);
+        const topCount = topCohort.reduce((a, s) => a + (s.themes?.[key] || 0), 0);
+        const botRate = botCount / botWritten;
+        const topRate = topCount / topWritten;
+        return { key, label, botCount, topCount, botRate, topRate, diff: botRate - topRate };
+      }).sort((a, b) => b.botRate - a.botRate);
+
+      const maxThemeRate = Math.max(0.05, ...themeEntries.map((t) => Math.max(t.botRate, t.topRate)));
+      const themesEl = document.getElementById('themesChart');
+      if (!ranked.length) {
+        themesEl.innerHTML = '<div class="empty-state">No qualifying stores for this filter.</div>';
+      } else {
+        themesEl.innerHTML = themeEntries.map((t) => `
+          <div class="theme-row">
+            <div>
+              <div style="font-weight:600; font-size:12.5px;">${esc(t.label)}</div>
+              <div class="num" style="font-size:11px; color:var(--ink-muted);">${t.botCount} vs ${t.topCount} mentions</div>
+            </div>
+            <div class="theme-bars">
+              <div class="theme-bar-line">
+                <div class="theme-bar-track">
+                  <div class="theme-bar-fill" style="width:${((t.botRate / maxThemeRate) * 100).toFixed(1)}%; background:var(--brand-kfc);"></div>
+                </div>
+                <span class="num" style="width:48px; text-align:right; font-size:11.5px; font-weight:600;">${pct(t.botRate)}</span>
+              </div>
+              <div class="theme-bar-line">
+                <div class="theme-bar-track">
+                  <div class="theme-bar-fill" style="width:${((t.topRate / maxThemeRate) * 100).toFixed(1)}%; background:var(--devyani-navy);"></div>
+                </div>
+                <span class="num" style="width:48px; text-align:right; font-size:11.5px; color:var(--ink-secondary);">${pct(t.topRate)}</span>
+              </div>
+            </div>
+            <div class="num" style="text-align:right; font-size:12px; font-weight:600; color:${t.diff > 0 ? 'var(--brand-kfc)' : 'var(--brand-vaango)'};">
+              ${t.diff >= 0 ? '+' : ''}${(t.diff * 100).toFixed(1)} pp
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // 5. City Table
+      const cityMap = new Map();
+      for (const s of filtered) {
+        if (!cityMap.has(s.city)) cityMap.set(s.city, []);
+        cityMap.get(s.city).push(s);
+      }
+      const cityRows = [...cityMap.entries()].map(([city, list]) => {
+        const stats = summarize(list);
+        const brandsPresent = [...new Set(list.map((s) => s.brand))].sort((a, b) => BRAND_ORDER.indexOf(a) - BRAND_ORDER.indexOf(b));
+        return {
+          city,
+          state: list[0].state,
+          brandsPresent,
+          ...stats,
+        };
+      });
+
+      const { key: sk, dir: sd } = state.citySort;
+      cityRows.sort((a, b) => {
+        const av = a[sk] ?? 0;
+        const bv = b[sk] ?? 0;
+        if (typeof av === 'string') return sd === 'asc' ? av.localeCompare(bv) : bv.localeCompare(av);
+        return sd === 'asc' ? av - bv : bv - av;
+      });
+
+      const cityBody = document.getElementById('cityTableBody');
+      if (!cityRows.length) {
+        cityBody.innerHTML = '<tr><td colspan="10" class="empty-state">No qualifying cities match the filter.</td></tr>';
+      } else {
+        cityBody.innerHTML = cityRows.map((c) => `
+          <tr class="clickable" data-city-pick="${esc(c.city)}" title="Click to filter by ${esc(c.city)}">
+            <td style="font-weight:600;">${esc(c.city)}</td>
+            <td style="color:var(--ink-secondary);">${esc(c.state)}</td>
+            <td>${c.brandsPresent.map((b) => `<span class="swatch" style="background:${BRAND_COLORS[b]}; margin-right:4px;" title="${esc(b)}"></span>`).join('')}<span style="font-size:11.5px; color:var(--ink-secondary);">${esc(c.brandsPresent.join(', '))}</span></td>
+            <td class="num num-col">${c.stores}</td>
+            <td class="num num-col">${numFmt(c.written)}</td>
+            <td class="num num-col">${c.avgRating.toFixed(2)}</td>
+            <td class="num num-col">${c.medRating.toFixed(2)}</td>
+            <td class="num num-col" style="font-weight:600;">${pct(c.negShare)}</td>
+            <td class="num num-col">${pct(c.negNoReplyShare)}</td>
+            <td class="num num-col">${pct(c.opsShare)}</td>
+          </tr>
+        `).join('');
+      }
+
+      // 6. Bottom 50 Table
+      const b50Body = document.getElementById('bottom50Body');
+      if (!bottom50.length) {
+        b50Body.innerHTML = '<tr><td colspan="9" class="empty-state">No qualifying stores match the current filter.</td></tr>';
+      } else {
+        b50Body.innerHTML = bottom50.map((s, idx) => {
+          const q = s.quoted_review;
+          const tagsHtml = (q?.tags || []).map((t) => {
+            const isOps = t === 'wait_time' || t === 'order_accuracy';
+            return `<span class="tag ${isOps ? 'tag-ops' : ''}">${esc(THEME_LABELS[t] || t)}</span>`;
+          }).join('');
+          return `
+            <tr>
+              <td class="num num-col" style="color:var(--ink-muted); font-weight:600;">${idx + 1}</td>
+              <td>
+                <div style="margin-bottom:4px;">${brandBadge(s.brand)}</div>
+                <div class="outlet-name">
+                  <a href="${esc(s.maps_url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)}</a>
+                </div>
+                <div class="outlet-loc">${esc(shortLocality(s.address, s.city))}</div>
+              </td>
+              <td>
+                <div style="font-weight:600;">${esc(s.city)}</div>
+                <div style="font-size:11.5px; color:var(--ink-muted); text-transform:capitalize;">${esc(s.format)}</div>
+              </td>
+              <td class="num num-col">${s.written_review_count}</td>
+              <td class="num num-col">
+                <div style="font-weight:600;">${s.rating?.toFixed(1) ?? '—'}</div>
+                <div style="font-size:10.5px; color:var(--ink-muted);">med ${s.sample_median_rating?.toFixed(1) ?? '—'}</div>
+              </td>
+              <td class="num num-col">
+                <div class="mini-bar-wrap">
+                  <span class="mini-bar"><span style="width:${Math.min(100, s.neg_1_2_share * 100).toFixed(0)}%; background:var(--brand-kfc);"></span></span>
+                  <span style="font-weight:600;">${pct(s.neg_1_2_share)}</span>
+                </div>
+                <div style="font-size:10.5px; color:var(--ink-muted);">${s.neg_1_2_count}/${s.written_review_count}</div>
+              </td>
+              <td class="num num-col">${pct(s.neg_no_reply_share)}</td>
+              <td class="num num-col">
+                <div style="font-weight:600; color:${s.ops_friction_share >= 0.1 ? 'var(--brand-kfc)' : 'var(--ink)'};">${pct(s.ops_friction_share)}</div>
+                <div style="font-size:10.5px; color:var(--ink-muted);">W:${s.wait_time_neg_count} · A:${s.order_accuracy_neg_count}</div>
+              </td>
+              <td>
+                ${q ? `
+                  <div class="quote-text">“${esc(q.text)}”</div>
+                  <div class="quote-meta">${q.stars}★ · ${esc(q.date || 'n/a')} · ${q.has_owner_reply ? 'Owner replied' : 'No owner reply'}</div>
+                  <div>${tagsHtml}</div>
+                ` : '<span style="color:var(--ink-muted);">No 1–2★ written quote</span>'}
+              </td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      // 7. Low-Data Table
+      renderLowData();
+    }
+
+    function renderLowData() {
+      const q = state.lowDataSearch.trim().toLowerCase();
+      const pool = state.lowData.filter((s) => {
+        if (state.brand !== 'ALL' && s.brand !== state.brand) return false;
+        if (state.city !== 'ALL' && s.city !== state.city) return false;
+        if (state.format !== 'ALL' && s.format !== state.format) return false;
+        if (q) {
+          const hay = `${s.name} ${s.brand} ${s.city} ${s.state} ${s.address} ${s.format}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const totalPages = Math.max(1, Math.ceil(pool.length / state.lowDataPageSize));
+      if (state.lowDataPage > totalPages) state.lowDataPage = totalPages;
+      const start = (state.lowDataPage - 1) * state.lowDataPageSize;
+      const slice = pool.slice(start, start + state.lowDataPageSize);
+
+      document.getElementById('lowDataSub').textContent =
+        `${numFmt(pool.length)} operational India outlets with < 30 written reviews captured (excluded from all averages, charts, and ranks above).`;
+
+      const body = document.getElementById('lowDataBody');
+      if (!slice.length) {
+        body.innerHTML = '<tr><td colspan="8" class="empty-state">No low-data outlets match this search/filter.</td></tr>';
+      } else {
+        body.innerHTML = slice.map((s) => `
+          <tr>
+            <td>${brandBadge(s.brand)}</td>
+            <td>
+              <a href="${esc(s.maps_url)}" target="_blank" rel="noopener noreferrer" style="font-weight:600;">${esc(s.name)}</a>
+              <div style="font-size:11.5px; color:var(--ink-muted);">${esc(shortLocality(s.address, s.city))}</div>
+            </td>
+            <td>${esc(s.city)}</td>
+            <td style="color:var(--ink-secondary);">${esc(s.state)}</td>
+            <td style="text-transform:capitalize;">${esc(s.format)}</td>
+            <td class="num num-col">${s.rating !== null ? s.rating.toFixed(1) : '—'}</td>
+            <td class="num num-col">${numFmt(s.total_review_count)}</td>
+            <td class="num num-col">${s.written_review_count}</td>
+          </tr>
+        `).join('');
+      }
+
+      document.getElementById('lowDataPagerInfo').textContent =
+        `Page ${state.lowDataPage} of ${totalPages} (${numFmt(pool.length)} low-data outlets)`;
+      document.getElementById('btnLowPrev').disabled = state.lowDataPage <= 1;
+      document.getElementById('btnLowNext').disabled = state.lowDataPage >= totalPages;
+    }
+
+    function renderLimitations() {
+      const m = state.meta;
+      const c = m.counts;
+      const ref = m.reference_footprint;
+      document.getElementById('limitsGrid').innerHTML = `
+        <div class="limit-item">
+          <h3>Scrape Date &amp; Snapshot</h3>
+          <p>Collected on <strong class="num">${esc(m.scrape_date)}</strong> from publicly visible Google Maps listings and reviews. Ratings, review counts, and owner replies reflect that snapshot only.</p>
+        </div>
+        <div class="limit-item">
+          <h3>Footprint vs Reported 1,857 Stores</h3>
+          <p>Found <strong class="num">${numFmt(c.discovered_total)}</strong> operational India listings on Google Maps (KFC <span class="num">${numFmt(c.discovered_by_brand['KFC'] || 0)}</span>, Pizza Hut <span class="num">${numFmt(c.discovered_by_brand['Pizza Hut'] || 0)}</span>, Costa Coffee <span class="num">${numFmt(c.discovered_by_brand['Costa Coffee'] || 0)}</span>, Vaango <span class="num">${numFmt(c.discovered_by_brand['Vaango'] || 0)}</span>) vs Devyani International's reported <strong class="num">${numFmt(ref.total_india)}</strong> India stores at 31 Mar 2026 (KFC ${ref.kfc}, Pizza Hut ${ref.pizza_hut}, own brands ${ref.own_brands}, Costa ~${ref.costa_approx}). Google Maps does not identify franchisee entity per KFC or Pizza Hut outlet (Devyani vs co-franchisee), and own-brand counts include non-Vaango food-court concepts.</p>
+        </div>
+        <div class="limit-item">
+          <h3>30+ Written Review Threshold &amp; Sample Cap</h3>
+          <p>Strict threshold: only the <strong class="num">${numFmt(c.qualifying_total)}</strong> outlets with <strong class="num">30+</strong> captured written reviews enter any average, chart, or rank. The remaining <strong class="num">${numFmt(c.low_data_total)}</strong> listings sit in the low-data table. Review scrape was configured up to <span class="num">${m.review_sample_cap_configured}</span> newest reviews per store with an effective API-budget cap of <span class="num">${m.review_sample_cap_actual}</span> newest reviews per deep-scraped outlet (star-only ratings without text excluded).</p>
+        </div>
+        <div class="limit-item">
+          <h3>Owner Replies &amp; Missing Channels</h3>
+          <p>Owner reply rates reflect only responses publicly visible on Google Maps at scrape time. Delivery-aggregator reviews (Swiggy, Zomato), private customer-care tickets, footfall, order volumes, and store sales are not present in this dataset.</p>
+        </div>
+        <div class="limit-item">
+          <h3>Not a Survey · No Company Practice Claims</h3>
+          <p>Google Maps reviews are self-selected public posts skewed toward extreme experiences. Nothing on this page is a statistical customer survey or a statement about Devyani International's internal practices.</p>
+        </div>
+        <div class="limit-item">
+          <h3>Sampled Color Provenance</h3>
+          <p>Devyani navy (<code class="num">#1E2731</code>), gold accent (<code class="num">#ECAE30</code>), and Vaango olive (<code class="num">#62813B</code>) sampled from <code>dil-rjcorp.com</code>; KFC red (<code class="num">#E4002B</code>) from <code>online.kfc.co.in</code>; Pizza Hut red (<code class="num">#DA291C</code>) from <code>pizzahut.co.in</code>; Costa burgundy (<code class="num">#6B1831</code>) from <code>costacoffee.in</code>.</p>
+        </div>
+      `;
+    }
+
+    function exportCsv() {
+      const rows = sortBottom50(getFilteredQualifying());
+      const headers = [
+        'rank_wait_accuracy', 'place_id', 'brand', 'name', 'city', 'state', 'format',
+        'maps_rating', 'total_review_count', 'written_review_count',
+        'sample_avg_rating', 'sample_median_rating',
+        'neg_1_2_count', 'neg_1_2_share', 'neg_no_reply_count', 'neg_no_reply_share',
+        'wait_time_neg_count', 'order_accuracy_neg_count', 'ops_friction_share',
+        'quoted_review_stars', 'quoted_review_date', 'quoted_review_text', 'maps_url',
+      ];
+      const csvEsc = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+      const lines = [headers.join(',')];
+      rows.forEach((s, i) => {
+        lines.push([
+          i + 1, s.place_id, s.brand, s.name, s.city, s.state, s.format,
+          s.rating, s.total_review_count, s.written_review_count,
+          s.sample_avg_rating, s.sample_median_rating,
+          s.neg_1_2_count, s.neg_1_2_share, s.neg_no_reply_count, s.neg_no_reply_share,
+          s.wait_time_neg_count, s.order_accuracy_neg_count, s.ops_friction_share,
+          s.quoted_review?.stars ?? '', s.quoted_review?.date ?? '', s.quoted_review?.text ?? '', s.maps_url,
+        ].map(csvEsc).join(','));
+      });
+      const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `devyani-store-review-audit-${state.meta.scrape_date}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    async function init() {
+      const res = await fetch('data/stores.json');
+      if (!res.ok) throw new Error(`Failed to load data/stores.json (${res.status})`);
+      const data = await res.json();
+
+      state.meta = data.meta;
+      state.allStores = data.stores || [];
+      state.qualifying = state.allStores.filter((s) => s.qualifies === true && s.written_review_count >= 30);
+      state.lowData = state.allStores.filter((s) => !s.qualifies || s.written_review_count < 30);
+
+      document.getElementById('scrapeDateInline').textContent = state.meta.scrape_date;
+      document.getElementById('headerMeta').innerHTML = `
+        Scrape date: <strong>${esc(state.meta.scrape_date)}</strong><br />
+        Discovered: <strong>${numFmt(state.meta.counts.discovered_total)}</strong> India listings · Qualifying: <strong>${numFmt(state.qualifying.length)}</strong>
+      `;
+
+      // Populate city filter from qualifying stores (plus top cities)
+      const cities = [...new Set(state.qualifying.map((s) => s.city))].sort((a, b) => a.localeCompare(b));
+      const citySelect = document.getElementById('filterCity');
+      cities.forEach((c) => {
+        const opt = document.createElement('option');
+        opt.value = c;
+        opt.textContent = c;
+        citySelect.appendChild(opt);
+      });
+
+      // Wire filter events
+      document.getElementById('filterBrand').addEventListener('change', (e) => { state.brand = e.target.value; state.lowDataPage = 1; renderAll(); });
+      document.getElementById('filterCity').addEventListener('change', (e) => { state.city = e.target.value; state.lowDataPage = 1; renderAll(); });
+      document.getElementById('filterFormat').addEventListener('change', (e) => { state.format = e.target.value; state.lowDataPage = 1; renderAll(); });
+
+      document.getElementById('btnReset').addEventListener('click', () => {
+        state.brand = 'ALL'; state.city = 'ALL'; state.format = 'ALL';
+        state.lowDataSearch = ''; state.lowDataPage = 1;
+        document.getElementById('filterBrand').value = 'ALL';
+        document.getElementById('filterCity').value = 'ALL';
+        document.getElementById('filterFormat').value = 'ALL';
+        document.getElementById('lowDataSearch').value = '';
+        renderAll();
+      });
+
+      document.getElementById('btnExportCsv').addEventListener('click', exportCsv);
+
+      // Brand scope toggles
+      document.getElementById('btnBrandAll').addEventListener('click', () => {
+        state.brandScope = 'ALL';
+        document.getElementById('btnBrandAll').classList.add('active');
+        document.getElementById('btnBrandSameCity').classList.remove('active');
+        renderAll();
+      });
+      document.getElementById('btnBrandSameCity').addEventListener('click', () => {
+        state.brandScope = 'SAME_CITY';
+        document.getElementById('btnBrandSameCity').classList.add('active');
+        document.getElementById('btnBrandAll').classList.remove('active');
+        renderAll();
+      });
+
+      // Theme cohort toggles
+      document.getElementById('btnTheme50').addEventListener('click', () => {
+        state.themeMode = '50';
+        document.getElementById('btnTheme50').classList.add('active');
+        document.getElementById('btnTheme25').classList.remove('active');
+        renderAll();
+      });
+      document.getElementById('btnTheme25').addEventListener('click', () => {
+        state.themeMode = '25';
+        document.getElementById('btnTheme25').classList.add('active');
+        document.getElementById('btnTheme50').classList.remove('active');
+        renderAll();
+      });
+
+      // City sorting & row click-to-filter
+      document.querySelectorAll('th[data-city-sort]').forEach((th) => {
+        th.addEventListener('click', () => {
+          const key = th.dataset.citySort;
+          if (state.citySort.key === key) {
+            state.citySort.dir = state.citySort.dir === 'desc' ? 'asc' : 'desc';
+          } else {
+            state.citySort = { key, dir: key === 'city' ? 'asc' : 'desc' };
+          }
+          renderAll();
+        });
+      });
+
+      document.getElementById('cityTableBody').addEventListener('click', (e) => {
+        const tr = e.target.closest('tr[data-city-pick]');
+        if (!tr) return;
+        const picked = tr.dataset.cityPick;
+        state.city = state.city === picked ? 'ALL' : picked;
+        document.getElementById('filterCity').value = state.city;
+        state.lowDataPage = 1;
+        renderAll();
+      });
+
+      // Low-data search & pagination
+      document.getElementById('lowDataSearch').addEventListener('input', (e) => {
+        state.lowDataSearch = e.target.value;
+        state.lowDataPage = 1;
+        renderLowData();
+      });
+      document.getElementById('btnLowPrev').addEventListener('click', () => {
+        if (state.lowDataPage > 1) { state.lowDataPage--; renderLowData(); }
+      });
+      document.getElementById('btnLowNext').addEventListener('click', () => {
+        state.lowDataPage++; renderLowData();
+      });
+
+      renderLimitations();
+      renderAll();
+    }
+
+    init().catch((err) => {
+      document.getElementById('headerMeta').textContent = 'Error loading data/stores.json';
+      console.error(err);
+    });
+  </script>
+</body>
+</html>
